@@ -1,8 +1,8 @@
 # Euclidean Projection onto Linear Constraints with Tolerance
 
-This repository accompanies the paper *Euclidean Projection onto Linear Constraints with
-Tolerance* by Howard Heaton (Typal Academy). The paper gives a formula for the point
-closest to `x` in the set
+This repository accompanies the paper [*Euclidean Projection onto Linear Constraints with
+Tolerance*](https://arxiv.org/abs/2407.16998) by Howard Heaton (Typal
+Academy). The paper gives a formula for the point closest to `x` in the set
 
 ```
 C = { u : ‖A u - b‖ ≤ ε }
@@ -14,3 +14,17 @@ by step, so you can read the two side by side.
 
 **New to Lean?** Start with the [step-by-step guide](lean/README.md). It covers installing
 Lean, checking the proof, and reading it.
+
+## Citation
+
+```bibtex
+@misc{heaton2026euclidean,
+  title         = {Euclidean Projection onto Linear Constraints with Tolerance},
+  author        = {Howard Heaton},
+  year          = {2026},
+  eprint        = {2407.16998},
+  archivePrefix = {arXiv},
+  primaryClass  = {math.OC},
+  url           = {https://arxiv.org/abs/2407.16998}
+}
+```
