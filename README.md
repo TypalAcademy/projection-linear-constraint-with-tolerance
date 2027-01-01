@@ -15,6 +15,9 @@ by step, so you can read the two side by side.
 **New to Lean?** Start with the [step-by-step guide](lean/README.md). It covers installing
 Lean, checking the proof, and reading it.
 
+The [`examples/`](examples/) folder has two short Python scripts that use the projection on
+basis pursuit and basis pursuit denoising.
+
 ## Citation
 
 ```bibtex

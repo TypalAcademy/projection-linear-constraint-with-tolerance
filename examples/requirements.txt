@@ -1,0 +1,4 @@
+numpy<2.5  # spgl1 0.0.3 fails on NumPy 2.5
+scipy
+matplotlib
+spgl1==0.0.3

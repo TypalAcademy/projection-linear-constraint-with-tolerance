@@ -1,4 +1,6 @@
-# Numerical examples are not published yet.
-examples/
+# Previous research code, kept locally
+examples-old/
 
+__pycache__/
+.venv/
 .DS_Store
