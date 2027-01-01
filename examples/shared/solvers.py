@@ -12,7 +12,7 @@ from typing import Callable
 import numpy as np
 from spgl1 import spgl1
 
-from projection import Projection
+from .projection import Projection
 
 # SPGL1 warns whenever its line search has to retry. That is normal here.
 logging.getLogger("spgl1").setLevel(logging.ERROR)

@@ -4,7 +4,7 @@ from time import perf_counter
 
 import numpy as np
 
-from solvers import drs
+from .solvers import drs
 
 
 def reference_optimum(problem, iters=5000):

@@ -18,6 +18,17 @@ Lean, checking the proof, and reading it.
 The [`examples/`](examples/) folder has two short Python scripts that use the projection on
 basis pursuit and basis pursuit denoising.
 
+## Layout
+
+```
+lean/                        the machine-checked proof (start with lean/README.md)
+  ProjectionTolerance/       Lemma 1 and Proposition 1 in Lean
+examples/                    numerical examples in Python (start with examples/README.md)
+  basis_pursuit/             README.md, problem.py, run.py, convergence.png
+  basis_pursuit_denoising/   README.md, problem.py, run.py, convergence.png
+  shared/                    projection, solvers, benchmark, plotting
+```
+
 ## Citation
 
 ```bibtex

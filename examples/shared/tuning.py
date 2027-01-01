@@ -2,7 +2,7 @@
 
 import numpy as np
 
-from metrics import errors, steps_to_reach
+from .metrics import errors, steps_to_reach
 
 TUNING_SEEDS = range(101, 106)
 TARGET, STRICT_TARGET = 1e-6, 1e-10

@@ -1,11 +1,8 @@
 """Draw the two convergence plots, with a table of costs to the right."""
 
-from pathlib import Path
-
 import matplotlib.pyplot as plt
 import numpy as np
 
-PLOTS = Path(__file__).parent / "plots"
 PROJECTION = r"$\mathcal{P}_{\mathcal{C}}(x)$"
 FOOTNOTE = (
     "Reached once the relative violation and the\n"
@@ -74,7 +71,7 @@ def _draw_table(ax, solvers, summaries, tolerances, problems):
     )
 
 
-def plot(title, violation_label, solvers, summaries, tolerances, problems, filename):
+def plot(title, violation_label, solvers, summaries, tolerances, problems, output):
     fig, (violation_ax, error_ax, table_ax) = plt.subplots(
         1, 3, figsize=(15, 3.6), gridspec_kw={"width_ratios": [1, 1, 1.15]}
     )
@@ -93,7 +90,6 @@ def plot(title, violation_label, solvers, summaries, tolerances, problems, filen
     _draw_table(table_ax, solvers, summaries, tolerances, problems)
     fig.suptitle(title, fontsize=11)
     fig.tight_layout()
-    PLOTS.mkdir(exist_ok=True)
-    fig.savefig(PLOTS / filename, dpi=160)
+    fig.savefig(output, dpi=160)
     plt.close(fig)
-    print(f"Saved plots/{filename}")
+    print(f"Saved {output}")

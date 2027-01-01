@@ -1,12 +1,15 @@
 """Basis pursuit denoising:  minimize ||x||_1  subject to  ||Ax - b|| <= eps."""
 
-from benchmark import benchmark
-from problems import basis_pursuit_denoising
+from pathlib import Path
+
+from shared.benchmark import benchmark
+
+from .problem import make_problem
 
 benchmark(
     "Basis pursuit denoising",
-    basis_pursuit_denoising,
+    make_problem,
     iters=1000,
     violation_label=r"max($\|Ax-b\| - \varepsilon$, 0) $/\, \varepsilon$",
-    filename="bpdn.png",
+    output=Path(__file__).parent / "convergence.png",
 )

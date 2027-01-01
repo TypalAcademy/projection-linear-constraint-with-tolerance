@@ -4,10 +4,10 @@ from dataclasses import dataclass
 
 import numpy as np
 
-from metrics import errors, reference_optimum, step_times, steps_to_reach
-from plotting import plot
-from solvers import SOLVERS
-from tuning import TUNING_SEEDS, tune
+from .metrics import errors, reference_optimum, step_times, steps_to_reach
+from .plotting import plot
+from .solvers import SOLVERS
+from .tuning import TUNING_SEEDS, tune
 
 TEST_SEEDS = range(1, 31)
 TOLERANCES = [1e-4, 1e-6, 1e-10]
@@ -65,7 +65,7 @@ def _test_all(make_problem, settings, iters):
     return {name: _summarize(results) for name, results in runs.items()}
 
 
-def benchmark(title, make_problem, iters, violation_label, filename):
+def benchmark(title, make_problem, iters, violation_label, output):
     """make_problem(seed) returns a Problem; iters is the length of every run."""
     settings = _tune_all(make_problem, iters)
     summaries = _test_all(make_problem, settings, iters)
@@ -82,5 +82,5 @@ def benchmark(title, make_problem, iters, violation_label, filename):
         summaries,
         TOLERANCES,
         len(TEST_SEEDS),
-        filename,
+        output,
     )
